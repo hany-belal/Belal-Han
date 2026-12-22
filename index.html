@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17130e">
+<meta name="description" content="منيو مطبخ أم علاء — أكل بيتي بطعم السعادة، جودة ونظافة ومذاق مميز.">
+<title>مطبخ أم علاء | للأكل البيتي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#f4c94f;--cream:#fff8e9;--dark:#17130e;--muted:#6f6250;--red:#a91f3c;--green:#27683d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5eee0;color:#251d14;font-family:'Cairo',sans-serif}
+.hero{min-height:370px;padding:42px 20px 34px;text-align:center;color:#fff8e9;background:radial-gradient(ellipse at top,#49321a 0,#21180f 55%,#120f0b 100%);position:relative;overflow:hidden;border-bottom:5px solid var(--gold)}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#d6a63c;opacity:.3;font-size:100px}.hero:before{top:8px;right:5%}.hero:after{bottom:-30px;left:7%;font-size:140px}
+.eyebrow{display:inline-block;border:1px solid #c9a24b;border-radius:99px;padding:6px 18px;color:#f5d982;font-size:13px;font-weight:700;letter-spacing:.3px}
+h1{font-size:clamp(40px,8vw,76px);line-height:1.15;margin:17px 0 8px;color:var(--gold);text-shadow:0 3px 0 #6e4314,0 7px 20px #000;font-weight:900}
+.subtitle{font-size:clamp(16px,3vw,23px);margin:8px auto 18px;color:#fff3d6}.hero-tags{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}.hero-tags span{background:#ffffff12;border:1px solid #ffffff26;border-radius:30px;padding:7px 13px;font-size:13px}
+.wrap{max-width:1160px;margin:auto;padding:24px 16px 44px}.toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:20px}.search{flex:1;min-width:200px;max-width:440px;padding:13px 17px;border:1px solid #e3d4b8;border-radius:14px;background:white;font:inherit;outline:none}.search:focus{border-color:#bb8a27;box-shadow:0 0 0 3px #e9ce8b55}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{border:1px solid #e3d4b8;background:#fffaf0;border-radius:30px;padding:9px 13px;font:700 13px 'Cairo';cursor:pointer;color:#4b3a25}.filter.active,.filter:hover{background:#282016;color:#ffe17c;border-color:#282016}
+.intro{display:flex;align-items:center;gap:12px;margin:20px 0 18px}.intro h2{font-size:22px;margin:0}.intro p{color:var(--muted);font-size:13px;margin:2px 0 0}.intro .line{height:1px;background:#ddcba8;flex:1}
+.menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.category{background:#fffaf0;border:1px solid #eadbc0;border-radius:20px;overflow:hidden;box-shadow:0 7px 22px #5b42120c;scroll-margin-top:15px}.category-head{padding:16px 18px;background:#282016;color:#fff8e9;display:flex;align-items:center;gap:10px}.category-head .emoji{font-size:24px}.category-head h3{font-size:17px;margin:0;font-weight:800}.category-head small{display:block;color:#e8c96f;font-size:11px;font-weight:500;margin-top:2px}.items{padding:7px 17px 14px}.item{display:flex;align-items:flex-start;gap:10px;justify-content:space-between;padding:12px 0;border-bottom:1px dashed #e6d8c0}.item:last-child{border-bottom:0}.item-name{font-weight:700;font-size:14px;line-height:1.7}.item-note{display:block;color:#897b66;font-size:11px;font-weight:500}.price{flex-shrink:0;min-width:57px;text-align:center;border-radius:10px;padding:4px 8px;background:#f6d76f;color:#342511;font-weight:900;font-size:14px;line-height:1.6}.price.small{font-size:12px;min-width:auto}.featured{border:2px solid #d6a638}.featured .category-head{background:linear-gradient(120deg,#6c1c2d,#a8223e)}.notice{margin-top:14px;border-radius:16px;background:#e6f0df;color:#265b35;padding:14px 16px;font-weight:800;text-align:center;font-size:14px}.footer{background:#17130e;color:#fdf1d3;text-align:center;padding:30px 16px;border-top:4px solid var(--gold)}.footer h2{color:var(--gold);margin:0 0 8px;font-size:25px}.footer p{margin:4px 0;color:#e2d5bd}.order{display:inline-flex;align-items:center;gap:8px;margin-top:15px;padding:12px 23px;border-radius:99px;background:#218c50;color:white;text-decoration:none;font-weight:800}.footer-note{font-size:12px!important;color:#b9a98e!important;margin-top:12px!important}.hidden{display:none!important}
+@media(max-width:850px){.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:320px}}
+@media(max-width:560px){.wrap{padding:18px 11px 30px}.menu-grid{grid-template-columns:1fr;gap:13px}.hero{padding:32px 14px}.category-head{padding:13px 15px}.items{padding:5px 14px 10px}.item{padding:10px 0}.toolbar{align-items:stretch}.search{max-width:none;width:100%}.filters{flex-wrap:nowrap;overflow:auto;padding-bottom:4px}.filter{white-space:nowrap}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <span class="eyebrow">أكل بيتي معمول بحب ❤️</span>
+ <h1>مطبخ أم علاء</h1>
+ <p class="subtitle">للأكل البيتي · أكل بيتي.. بطعم السعادة</p>
+ <div class="hero-tags"><span>✦ جودة ونظافة</span><span>✦ مذاق مميز</span><span>✦ كل الأكلات اللي بتحبيها</span></div>
+</header>
+<main class="wrap">
+ <div class="toolbar"><input class="search" id="search" type="search" placeholder="🔎 دور على أكلة أو سعر..." aria-label="ابحث في المنيو"><div class="filters" id="filters"><button class="filter active" data-filter="all">كل المنيو</button><button class="filter" data-filter="main">الوجبات الرئيسية</button><button class="filter" data-filter="home">المحاشي</button><button class="filter" data-filter="side">الأصناف الجانبية</button><button class="filter" data-filter="ready">الجاهز</button></div></div>
+ <div class="intro"><div><h2>منيو مطبخ أم علاء</h2><p>اختار أكلك المفضل وشوف الأسعار</p></div><div class="line"></div></div>
+ <section class="menu-grid" id="menu">
+ <article class="category" data-cat="main"><div class="category-head"><span class="emoji">🍖</span><div><h3>الوجبات الرئيسية</h3><small>أكلات تشبع وتفرّح</small></div></div><div class="items">
+ <div class="item"><span class="item-name">بط 2 كيلو + كيلو محشي</span><span class="price">600 ج</span></div>
+ <div class="item"><span class="item-name">جوز حمام محشي فريك أو أرز</span><span class="price">450 ج</span></div>
+ <div class="item"><span class="item-name">فراخ مشوية + سلطات</span><span class="price">400 ج</span></div>
+ <div class="item"><span class="item-name">كفتة حاتي مشوية على الفحم + سلطات</span><span class="price">450 ج</span></div>
+ <div class="item"><span class="item-name">شيش طاووق</span><span class="price">350 ج</span></div>
+ <div class="item"><span class="item-name">شاورما لحمة أو فراخ</span><span class="price">370 ج</span></div>
+ <div class="item"><span class="item-name">حمام كداب بالقطعة</span><span class="price">100 ج</span></div>
+ <div class="item"><span class="item-name">وجبة سمك مقلي + رز + سلطة</span><span class="price">150 ج</span></div>
+ </div></article>
+ <article class="category featured" data-cat="home"><div class="category-head"><span class="emoji">🍃</span><div><h3>المحاشي والأصناف المميزة</h3><small>طعم بيتي أصيل</small></div></div><div class="items">
+ <div class="item"><span class="item-name">جميع أنواع المحاشي مشكل</span><span class="price">150 ج</span></div>
+ <div class="item"><span class="item-name">ورق عنب</span><span class="price">170 ج</span></div>
+ <div class="item"><span class="item-name">مبار بلدي على التحمير</span><span class="price">470 ج</span></div>
+ <div class="item"><span class="item-name">ورق عنب نص لحمة نص رز</span><span class="price">300 ج</span></div>
+ <div class="item"><span class="item-name">كوارع طواجن</span><span class="price small">حسب الطلب</span></div>
+ </div></article>
+ <article class="category" data-cat="side"><div class="category-head"><span class="emoji">🥘</span><div><h3>الأصناف الجانبية</h3><small>تكمل سفرتك</small></div></div><div class="items">
+ <div class="item"><span class="item-name">صينية مكرونة بالبشاميل</span><span class="price">350 ج</span></div>
+ <div class="item"><span class="item-name">صينية جلاش أو رقاق باللحم</span><span class="price">250/280 ج</span></div>
+ <div class="item"><span class="item-name">كوسة بالبشاميل</span><span class="price">230 ج</span></div>
+ <div class="item"><span class="item-name">بطاطس محشية باللحمة</span><span class="price">200 ج</span></div>
+ <div class="item"><span class="item-name">كوسة محشية باللحمة</span><span class="price">200 ج</span></div>
+ </div></article>
+ <article class="category" data-cat="side"><div class="category-head"><span class="emoji">🥟</span><div><h3>السمبوسك والمقبلات</h3><small>لقمة تفتح النفس</small></div></div><div class="items">
+ <div class="item"><span class="item-name">طبق سمبوسك لحمة</span><span class="price">150 ج</span></div>
+ <div class="item"><span class="item-name">طبق سمبوسك جبن</span><span class="price">140 ج</span></div>
+ </div></article>
+ <article class="category" data-cat="main"><div class="category-head"><span class="emoji">🍲</span><div><h3>الطواجن والأطباق الخاصة</h3><small>أطباق معمولة على الأصول</small></div></div><div class="items">
+ <div class="item"><span class="item-name">طاجن بامية باللحمة<span class="item-note">يكفي 5 أفراد + أرز + باذنجان</span></span><span class="price">750 ج</span></div>
+ <div class="item"><span class="item-name">فتة شاورما سوري</span><span class="price">120 ج</span></div>
+ </div></article>
+ <article class="category" data-cat="ready"><div class="category-head"><span class="emoji">🍔</span><div><h3>الوجبات الصحية والجاهزة</h3><small>اختيارات سريعة ولذيذة</small></div></div><div class="items">
+ <div class="item"><span class="item-name">وجبات دايت</span><span class="price">120 ج</span></div>
+ <div class="item"><span class="item-name">كفتة فراخ أو كفتة رز</span><span class="price">300 ج</span></div>
+ <div class="item"><span class="item-name">بانيه متبل جاهز على التحمير</span><span class="price">280 ج</span></div>
+ <div class="item"><span class="item-name">برجر بيتي الكيلو</span><span class="price">250 ج</span></div>
+ <div class="item"><span class="item-name">ورق كرنب مجهز على الحشو</span><span class="price">75 ج</span></div>
+ </div></article>
+ <article class="category" data-cat="side"><div class="category-head"><span class="emoji">🥬</span><div><h3>الخضار والصلصات</h3><small>تجهيزات بيتي على الجاهز</small></div></div><div class="items">
+ <div class="item"><span class="item-name">خضار مفروز (فاصوليا)</span><span class="price">70 ج</span></div>
+ <div class="item"><span class="item-name">خضار مفروز (سبانخ)</span><span class="price">70 ج</span></div>
+ <div class="item"><span class="item-name">صلصة جاهزة</span><span class="price">90 ج</span></div>
+ </div></article>
+ </section>
+ <div class="notice">❤️ عمل أطعمة ووجبات حسب الطلب · تجهيز عزومات وأطباق خاصة ❤️</div>
+</main>
+<footer class="footer"><h2>مطبخ أم علاء</h2><p>تضمن لكم ألذ الأكلات.. وبأعلى جودة ❤️</p><p>للطلب والاستفسار تواصلوا معانا</p><a class="order" href="#contact" id="order">💬 اطلب وجبتك</a><p class="footer-note" id="contact">الأسعار بالجنيه المصري · يُرجى تأكيد السعر والتفاصيل عند الطلب</p></footer>
+<script>
+const search=document.getElementById('search'), cards=[...document.querySelectorAll('.category')], buttons=[...document.querySelectorAll('.filter')];let category='all';
+function update(){const q=search.value.trim().toLocaleLowerCase('ar');cards.forEach(card=>{const matchCat=category==='all'||card.dataset.cat===category;const matchText=card.innerText.toLocaleLowerCase('ar').includes(q);card.classList.toggle('hidden',!(matchCat&&matchText));});}
+search.addEventListener('input',update);buttons.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.filter;buttons.forEach(x=>x.classList.toggle('active',x===b));update();}));
+document.getElementById('order').addEventListener('click',e=>{e.preventDefault();alert('رقم واتساب الطلبات لسه محتاج يتضاف للموقع. ابعت الرقم عشان أفعّل زر الطلب المباشر.');});
+</script>
+</body></html>
