@@ -81,11 +81,11 @@ h1{font-size:clamp(40px,8vw,76px);line-height:1.15;margin:17px 0 8px;color:var(-
  </section>
  <div class="notice">❤️ عمل أطعمة ووجبات حسب الطلب · تجهيز عزومات وأطباق خاصة ❤️</div>
 </main>
-<footer class="footer"><h2>مطبخ أم علاء</h2><p>تضمن لكم ألذ الأكلات.. وبأعلى جودة ❤️</p><p>للطلب والاستفسار تواصلوا معانا</p><a class="order" href="#contact" id="order">💬 اطلب وجبتك</a><p class="footer-note" id="contact">الأسعار بالجنيه المصري · يُرجى تأكيد السعر والتفاصيل عند الطلب</p></footer>
+<footer class="footer"><h2>مطبخ أم علاء</h2><p>تضمن لكم ألذ الأكلات.. وبأعلى جودة ❤️</p><p>للطلب والاستفسار تواصلوا معانا</p><a class="order" href="https://wa.me/201120248021?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%A8%D8%AE%20%D8%A3%D9%85%20%D8%B9%D9%84%D8%A7%D8%A1" target="_blank" rel="noopener">💬 اطلب وجبتك على واتساب</a><p class="footer-note" id="contact">الأسعار بالجنيه المصري · يُرجى تأكيد السعر والتفاصيل عند الطلب</p></footer>
 <script>
 const search=document.getElementById('search'), cards=[...document.querySelectorAll('.category')], buttons=[...document.querySelectorAll('.filter')];let category='all';
 function update(){const q=search.value.trim().toLocaleLowerCase('ar');cards.forEach(card=>{const matchCat=category==='all'||card.dataset.cat===category;const matchText=card.innerText.toLocaleLowerCase('ar').includes(q);card.classList.toggle('hidden',!(matchCat&&matchText));});}
 search.addEventListener('input',update);buttons.forEach(b=>b.addEventListener('click',()=>{category=b.dataset.filter;buttons.forEach(x=>x.classList.toggle('active',x===b));update();}));
-document.getElementById('order').addEventListener('click',e=>{e.preventDefault();alert('رقم واتساب الطلبات لسه محتاج يتضاف للموقع. ابعت الرقم عشان أفعّل زر الطلب المباشر.');});
+
 </script>
 </body></html>
